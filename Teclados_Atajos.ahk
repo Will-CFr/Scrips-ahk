@@ -55,3 +55,6 @@ KeyWait, c
 Send {MButton up}
 return
 
+!1::
+Send {Enter}
+return
