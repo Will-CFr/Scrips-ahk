@@ -58,3 +58,11 @@ return
 !1::
 Send {Enter}
 return
+
+!3::
+Send {Shift down}
+Send {MButton down}
+KeyWait, 3
+Send {MButton up}
+Send {Shift up}
+return
